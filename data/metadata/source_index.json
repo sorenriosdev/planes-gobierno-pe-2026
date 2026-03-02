@@ -1,0 +1,1190 @@
+{
+  "14": {
+    "partido": "PARTIDO DEMOCRATICO SOMOS PERU",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29681,
+          "idOrganizacionPolitica": 14,
+          "txOrganizacionPolitica": "PARTIDO DEMOCRATICO SOMOS PERU",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/1334ac30-c28e-42a5-8fc5-79a4638ccd2a.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/c1e6b2ab-a51c-4881-9365-033ec7b23577.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 1.44,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "22": {
+    "partido": "RENOVACION POPULAR",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29683,
+          "idOrganizacionPolitica": 22,
+          "txOrganizacionPolitica": "RENOVACION POPULAR",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/2096b44a-f3b6-4c81-b03d-94fbfc9ac762.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/5a861148-6867-430a-9308-6eadf2868ed1.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 0.37,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "1257": {
+    "partido": "ALIANZA PARA EL PROGRESO",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29685,
+          "idOrganizacionPolitica": 1257,
+          "txOrganizacionPolitica": "ALIANZA PARA EL PROGRESO",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/72576403-804a-4f28-85d3-bf4c7e648667.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/707fd179-701a-43e6-b814-71d8b9301852.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 0.98,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "1264": {
+    "partido": "JUNTOS POR EL PERU",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29688,
+          "idOrganizacionPolitica": 1264,
+          "txOrganizacionPolitica": "JUNTOS POR EL PERU",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/3dd0e649-061c-4f31-8c3f-7a0836b58bde.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/ec164ae5-0cc4-4a12-ac5e-762af886cc9a.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 1.38,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "1366": {
+    "partido": "FUERZA POPULAR",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29690,
+          "idOrganizacionPolitica": 1366,
+          "txOrganizacionPolitica": "FUERZA POPULAR",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/da4b943d-4344-4743-9362-a11ccf3054cb.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/54765cdc-b494-409a-a30c-9e6bb2833566.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 2.21,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "2173": {
+    "partido": "AVANZA PAIS - PARTIDO DE INTEGRACION SOCIAL",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29691,
+          "idOrganizacionPolitica": 2173,
+          "txOrganizacionPolitica": "AVANZA PAIS - PARTIDO DE INTEGRACION SOCIAL",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/5857261c-789e-4599-ac05-4531654b10b4.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/cb71b186-9375-402c-be01-81fde4a4f3e7.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 1.24,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "2218": {
+    "partido": "PARTIDO POLITICO NACIONAL PERU LIBRE",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29744,
+          "idOrganizacionPolitica": 2218,
+          "txOrganizacionPolitica": "PARTIDO POLITICO NACIONAL PERU LIBRE",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/b2d25860-484e-4226-bd13-a57fb83c59cb.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/f4681d3f-c1ea-486b-a795-547995c21d33.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 0.89,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "2731": {
+    "partido": "PODEMOS PERU",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29694,
+          "idOrganizacionPolitica": 2731,
+          "txOrganizacionPolitica": "PODEMOS PERU",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/67b637b0-e2f7-47cc-8b23-fa16be709cc2.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/57cca898-e581-4019-9be0-dd9c44076703.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 3.79,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "2840": {
+    "partido": "PARTIDO MORADO",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29687,
+          "idOrganizacionPolitica": 2840,
+          "txOrganizacionPolitica": "PARTIDO MORADO",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/6eb5d4b8-bd18-4cf0-ae0e-e250ca085f5f.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/438a1d07-1ffb-4d88-a044-5e9a73097ce2.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 3.87,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "2857": {
+    "partido": "PARTIDO FRENTE DE LA ESPERANZA 2021",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29699,
+          "idOrganizacionPolitica": 2857,
+          "txOrganizacionPolitica": "PARTIDO FRENTE DE LA ESPERANZA 2021",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/d656b83f-3177-4053-a381-0f36ec99490a.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/a29bd31b-ba8f-403c-ac52-9d43d3782c7b.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 0.52,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "2867": {
+    "partido": "PARTIDO DEMOCRATA UNIDO PERU",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29700,
+          "idOrganizacionPolitica": 2867,
+          "txOrganizacionPolitica": "PARTIDO DEMOCRATA UNIDO PERU",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/2e5235de-e828-45f0-92cc-017a830abc33.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/0479dbb9-475f-40fe-8288-df630419c7f4.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 0.2,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "2869": {
+    "partido": "PARTIDO PATRIOTICO DEL PERU",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29749,
+          "idOrganizacionPolitica": 2869,
+          "txOrganizacionPolitica": "PARTIDO PATRIOTICO DEL PERU",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/6de519cb-bb4d-4319-a11b-be65d4438f4f.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/a45d799b-a8c3-4505-9d13-73a4289fd9ee.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 0.4,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "2895": {
+    "partido": "PARTIDO DEMOCRATA VERDE",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29702,
+          "idOrganizacionPolitica": 2895,
+          "txOrganizacionPolitica": "PARTIDO DEMOCRATA VERDE",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/3f2a939b-edf2-4505-b709-df775a5e0038.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/49c261f9-1d57-4d77-a5d3-b3f5b4562ba7.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 3.34,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "2898": {
+    "partido": "FE EN EL PERU",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29696,
+          "idOrganizacionPolitica": 2898,
+          "txOrganizacionPolitica": "FE EN EL PERU",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/b4869a0b-ff3d-47d7-af7b-62fd1295db83.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/f470547e-6200-48b8-8035-7cc227135a93.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 0.38,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "2921": {
+    "partido": "PARTIDO POLITICO PRIN",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29746,
+          "idOrganizacionPolitica": 2921,
+          "txOrganizacionPolitica": "PARTIDO POLITICO PRIN",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/3b89548c-81fa-479d-9ff9-2b7011fec7d2.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/4ab0caad-f051-42a3-b3f8-236ba7df2e3b.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 0.44,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "2924": {
+    "partido": "PERU MODERNO",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29707,
+          "idOrganizacionPolitica": 2924,
+          "txOrganizacionPolitica": "PERU MODERNO",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/12de1a7b-008b-43c5-9159-c62c9b45eab1.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/c27a6054-ece1-4c00-a3d0-ad3c23b0b9bb.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 0.56,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "2925": {
+    "partido": "PARTIDO POLITICO PERU PRIMERO",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29709,
+          "idOrganizacionPolitica": 2925,
+          "txOrganizacionPolitica": "PARTIDO POLITICO PERU PRIMERO",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/f9624874-7cf6-4737-8db3-b73707c98e70.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/db264271-bd78-4c78-af6c-c1fd64a2d6f5.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 2.98,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "2927": {
+    "partido": "SALVEMOS AL PERU",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29710,
+          "idOrganizacionPolitica": 2927,
+          "txOrganizacionPolitica": "SALVEMOS AL PERU",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/40877746-e670-42d3-840b-cdf683f46355.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/bf527749-0c7c-4642-a1d5-b8f15b4a8945.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 2.28,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "2930": {
+    "partido": "PARTIDO APRISTA PERUANO",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29745,
+          "idOrganizacionPolitica": 2930,
+          "txOrganizacionPolitica": "PARTIDO APRISTA PERUANO",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/4d581919-b090-43d4-89e4-e284fde587b7.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/ed45f5ef-bec7-427c-b998-f4d5abec0d48.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 1.61,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "2931": {
+    "partido": "PRIMERO LA GENTE - COMUNIDAD, ECOLOGIA, LIBERTAD Y PROGRESO",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29704,
+          "idOrganizacionPolitica": 2931,
+          "txOrganizacionPolitica": "PRIMERO LA GENTE - COMUNIDAD, ECOLOGIA, LIBERTAD Y PROGRESO",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/1430b48a-b7d1-4acf-970e-7c5e58f450c2.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/1d58a0ed-0df0-4000-9792-df5ddd53ea2f.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 0.53,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "2932": {
+    "partido": "PARTIDO POLITICO PERU ACCION",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29714,
+          "idOrganizacionPolitica": 2932,
+          "txOrganizacionPolitica": "PARTIDO POLITICO PERU ACCION",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/f4e5c2c2-b0df-4033-adda-6617af774154.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/04492ff5-792a-43c1-a952-05cc305c79b4.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 0.41,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "2933": {
+    "partido": "LIBERTAD POPULAR",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29715,
+          "idOrganizacionPolitica": 2933,
+          "txOrganizacionPolitica": "LIBERTAD POPULAR",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/30bab146-a532-4d1b-87a7-e0f8078dc70b.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/77f7d01e-0ae1-4bff-8763-4e18303733c0.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 0.93,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "2935": {
+    "partido": "PARTIDO SICREO",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29716,
+          "idOrganizacionPolitica": 2935,
+          "txOrganizacionPolitica": "PARTIDO SICREO",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/e9d731a4-a79f-42e0-9ff7-29f6abe2bd3f.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/158f6b39-7a03-405f-b152-6a5a0af4f395.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 0.53,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "2939": {
+    "partido": "PARTIDO DE LOS TRABAJADORES Y EMPRENDEDORES PTE - PERU",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29717,
+          "idOrganizacionPolitica": 2939,
+          "txOrganizacionPolitica": "PARTIDO DE LOS TRABAJADORES Y EMPRENDEDORES PTE - PERU",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/6988c030-5c2b-40d8-b656-dc48899d4d8c.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/51124bb5-022b-487d-9afc-78211fe2113d.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 0.1,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "2941": {
+    "partido": "PARTIDO CIVICO OBRAS",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29712,
+          "idOrganizacionPolitica": 2941,
+          "txOrganizacionPolitica": "PARTIDO CIVICO OBRAS",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/5643db28-6dbd-4d35-b79e-30d20d3bed85.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/79008239-1adf-42aa-ae86-7d604e36d2b8.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 0.86,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "2956": {
+    "partido": "PARTIDO PAIS PARA TODOS",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29718,
+          "idOrganizacionPolitica": 2956,
+          "txOrganizacionPolitica": "PARTIDO PAIS PARA TODOS",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/76291ee3-eba2-4c88-adef-2530f2d70bb8.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/fea1dba2-01b1-4831-ab7e-fbd1db6591c9.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 1.02,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "2961": {
+    "partido": "PARTIDO DEL BUEN GOBIERNO",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29720,
+          "idOrganizacionPolitica": 2961,
+          "txOrganizacionPolitica": "PARTIDO DEL BUEN GOBIERNO",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/19bde703-f7f4-4715-92f3-b82e19bbe651.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/a8762e2b-b6e6-4d27-84e4-4f0da5fc17b7.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 1.38,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "2967": {
+    "partido": "PROGRESEMOS",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29722,
+          "idOrganizacionPolitica": 2967,
+          "txOrganizacionPolitica": "PROGRESEMOS",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/b2f303a2-1e0d-4933-9d5f-04682a3710b0.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/ed137d45-cf88-47c0-9f15-4b10fd2107ea.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 0.97,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "2980": {
+    "partido": "AHORA NACION - AN",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29723,
+          "idOrganizacionPolitica": 2980,
+          "txOrganizacionPolitica": "AHORA NACION - AN",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/7d70c5e1-2246-42e8-90c2-372aa1cf7f52.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/f935e50c-929a-4279-a4de-6c03c6c24b8b.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 2.31,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "2985": {
+    "partido": "PARTIDO POLITICO INTEGRIDAD DEMOCRATICA",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29725,
+          "idOrganizacionPolitica": 2985,
+          "txOrganizacionPolitica": "PARTIDO POLITICO INTEGRIDAD DEMOCRATICA",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/ee89ac99-516b-4665-9297-413a0cf104de.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/4229a340-5d25-45c0-87dc-3f18d294c22c.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 1.98,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "2986": {
+    "partido": "PARTIDO DEMOCRATICO FEDERAL",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29729,
+          "idOrganizacionPolitica": 2986,
+          "txOrganizacionPolitica": "PARTIDO DEMOCRATICO FEDERAL",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": null,
+          "txRutaResumen": null,
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": false,
+          "pesoArchivo": 0,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "2995": {
+    "partido": "PARTIDO POLITICO COOPERACION POPULAR",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29748,
+          "idOrganizacionPolitica": 2995,
+          "txOrganizacionPolitica": "PARTIDO POLITICO COOPERACION POPULAR",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/582e0d55-19ee-4a7f-85ef-c254be5bada6.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/690d981f-30bb-4487-8d17-b995579c522b.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 0.55,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "2998": {
+    "partido": "UN CAMINO DIFERENTE",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29731,
+          "idOrganizacionPolitica": 2998,
+          "txOrganizacionPolitica": "UN CAMINO DIFERENTE",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/de662f06-21d5-4523-a3ec-4fcbacabe16c.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/8334f8be-c20c-4910-b1e3-fcf1a35f8197.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "PARTIDOS POLITICOS",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 1.34,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "3023": {
+    "partido": "UNIDAD NACIONAL",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29727,
+          "idOrganizacionPolitica": 3023,
+          "txOrganizacionPolitica": "UNIDAD NACIONAL",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/ae0c9ba2-6278-4ca7-b077-16ed2cc39e76.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/030f130b-7d76-4e2f-a9f4-99fd09e5c74a.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "ALIANZAS ELECTORALES",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 1.68,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "3024": {
+    "partido": "FUERZA Y LIBERTAD",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29736,
+          "idOrganizacionPolitica": 3024,
+          "txOrganizacionPolitica": "FUERZA Y LIBERTAD",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/d4ab9fba-d366-4083-bbf5-63aa465114d9.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/de628fd3-12db-4fad-9880-e8614e2359b6.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "ALIANZAS ELECTORALES",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 1.64,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  },
+  "3025": {
+    "partido": "ALIANZA ELECTORAL VENCEREMOS",
+    "datos": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "count": 1,
+      "messageLog": null,
+      "data": [
+        {
+          "totalPages": 0,
+          "totalRows": 1,
+          "rowNumber": 1,
+          "idPlanGobierno": 29733,
+          "idOrganizacionPolitica": 3025,
+          "txOrganizacionPolitica": "ALIANZA ELECTORAL VENCEREMOS",
+          "idTipoEleccion": 1,
+          "txTipoEleccion": "PRESIDENCIAL",
+          "idJuradoElectoral": 2039,
+          "juradoElectoral": "LIMA CENTRO 1",
+          "txRutaCompleto": "https://mpesije.jne.gob.pe/docs/9984addc-e998-43b1-920f-1178d4d973aa.pdf",
+          "txRutaResumen": "https://mpesije.jne.gob.pe/docs/d96622ee-a711-4a27-8fb3-639fa8023be7.pdf",
+          "txTipoPlan": "PLAN DE GOBIERNO",
+          "txEstadoLista": "PRESENTADA",
+          "txTipoOrganizacionPolitica": "ALIANZAS ELECTORALES",
+          "txUbigeoCompleto": "//",
+          "fileExist": true,
+          "pesoArchivo": 0.93,
+          "txCodigoExpediente": null
+        }
+      ],
+      "totalPages": 1
+    }
+  }
+}
